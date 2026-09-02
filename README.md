@@ -8,8 +8,8 @@ This project was developed as part of my journey into full-stack web development
 
 # Developers
 
-### Amna Khalid421
-### Nida Noor18
+### Amna Khalid
+### Nida Noor
 
 
 
